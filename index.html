@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taufiq Ahmed</title>
+<meta name="claude:search" content="A minimal academic homepage for a doctoral researcher in 3D perception, semantic mapping and digital twins. Visitors read a short bio, research interests, projects, publications with paper and code links, and education. Plain single-column layout with a portrait photo, black text on white and blue links, in the style of a classic academic personal page.">
+<meta name="description" content="Taufiq Ahmed, doctoral researcher at the Center for Machine Vision and Signal Analysis (CMVS), University of Oulu. 3D perception, semantic mapping, multimodal sensor fusion and robotic digital twins.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111315);--ink:light-dark(#1a1a1a,#e6e6e6);--mute:light-dark(#666,#9a9a9a);
+--line:light-dark(#e5e5e5,#2a2d30);--link:light-dark(#1a5fb4,#78aeed)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,sans-serif}
+main{max-width:800px;margin:0 auto;padding:56px 24px 40px}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1{font-size:36px;line-height:1.15;font-weight:600;margin:0 0 6px}
+h2{font-size:22px;font-weight:600;margin:0 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;font-weight:600;margin:0}
+p{margin:0 0 14px}
+section{margin-top:44px}
+
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 170px;gap:36px;align-items:start}
+@media(max-width:620px){.intro{grid-template-columns:minmax(0,1fr)}.avatar{order:-1;width:130px}}
+.role{color:var(--mute);margin:0 0 18px}
+.links{margin:18px 0 0}
+.links a{white-space:nowrap}
+.links span{color:var(--mute);margin:0 8px}
+.avatar{width:170px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:light-dark(#f1f1f1,#1d2023);display:grid;place-items:center;color:var(--mute);font-size:40px;font-weight:600}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin:0 0 4px}
+
+.item{margin:0 0 22px}
+.item h3 a{color:var(--ink)}
+.item h3 a:hover{color:var(--link)}
+.meta{color:var(--mute);font-size:15.5px;margin:2px 0 4px}
+.item p{margin:0 0 4px}
+.acts{font-size:15.5px}
+.acts a+a::before{content:"/";color:var(--mute);margin:0 8px;display:inline-block}
+.au b{font-weight:600;color:var(--ink)}
+.venue{font-style:italic}
+
+.edu{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 16px;margin:0}
+.edu dt{color:var(--mute)}
+.edu dd{margin:0 0 10px}
+@media(max-width:520px){.edu{grid-template-columns:minmax(0,1fr)}.edu dd{margin-bottom:14px}}
+
+footer{max-width:800px;margin:0 auto;padding:24px;color:var(--mute);font-size:14.5px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+
+<div class="intro">
+  <div>
+    <h1>Taufiq Ahmed</h1>
+    <p class="role">Doctoral Researcher, Center for Machine Vision and Signal Analysis (CMVS)<br>University of Oulu, Finland</p>
+    <p>I am a doctoral researcher in computer science at CMVS, University of Oulu, and part of the 6G Flagship research environment. My work sits where computer vision, robotics and wireless communication meet.</p>
+    <p>My PhD focuses on 3D indoor semantic mapping: turning camera, depth, LiDAR and wireless data into metric, object-level 3D representations that robots and digital twins can reason about. Earlier, I worked on long-tailed object detection for UAV imagery and LiDAR 3D detection.</p>
+    <p class="links">
+      <a href="mailto:taufiq.ahmed@oulu.fi">Email</a><span>/</span><a href="https://scholar.google.com/citations?user=bTTmnvIAAAAJ&amp;hl=en">Google Scholar</a><span>/</span><a href="https://github.com/Taufiq-Ahmed-pranto">GitHub</a><span>/</span><a href="https://www.linkedin.com/in/taufiq-ahmed-pranto/">LinkedIn</a><span>/</span><a href="https://www.oulu.fi/en/researchers/taufiq-ahmed">University profile</a>
+    </p>
+  </div>
+  <div class="avatar"><img src="assets/photo.jpg" alt="Portrait of Taufiq Ahmed" width="480" height="480"></div>
+</div>
+
+<section id="research">
+  <h2>Research interests</h2>
+  <ul class="plain">
+    <li>3D semantic mapping and metric 3D reconstruction from multi-view RGB-D and LiDAR data</li>
+    <li>Multimodal sensor fusion under occlusion, clutter and moving people</li>
+    <li>Robotic digital twins linking 3D perception, simulation (NVIDIA Isaac Sim) and radio propagation</li>
+    <li>Long-tailed learning for 2D and 3D object detection</li>
+  </ul>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="item">
+    <h3><a href="https://youtu.be/dItSl4x0qbI">Robotic digital twin of a real indoor space</a></h3>
+    <div class="meta">University of Oulu · Showcased at NVIDIA GTC 2025 and the Brooklyn 6G Summit</div>
+    <p>A digital twin that links 3D perception of a real environment with simulation in NVIDIA Isaac Sim and radio propagation, for sim-to-real robotics and 6G research.</p>
+    <div class="acts"><a href="https://youtu.be/dItSl4x0qbI">Demo video</a></div>
+  </div>
+  <div class="item">
+    <h3><a href="https://converge-project.eu/">CONVERGE</a></h3>
+    <div class="meta">Horizon Europe project, grant 101094831</div>
+    <p>Telecommunications and computer vision convergence tools for research infrastructures: vision-aided intelligent surfaces and base stations, a vision-radio simulator with a 3D environment modeller, and machine learning on multimodal data.</p>
+    <div class="acts"><a href="https://converge-project.eu/">Project website</a></div>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <div class="item">
+    <h3><a href="https://arxiv.org/abs/2609.38116">GA-EIRFS: A Geometry-Augmented Repeat-Factor Sampling Method for Long-Tailed LiDAR 3D Object Detection</a></h3>
+    <div class="meta au"><b>Taufiq Ahmed</b>, Constantino Álvarez Casado, Daniel Herrera Castro, Sasan Sharifipour, Abhishek Kumar, Miguel Bordallo López</div>
+    <div class="meta"><span class="venue">arXiv preprint</span>, 2026</div>
+    <div class="acts"><a href="https://arxiv.org/abs/2609.38116">arXiv</a><a href="https://arxiv.org/pdf/2609.38116">PDF</a><a href="https://github.com/Multimodal-Sensing-Lab/GA-EIRFS">Code</a></div>
+  </div>
+  <div class="item">
+    <h3><a href="https://doi.org/10.1109/IROS60139.2025.11246733">Exponentially Weighted Instance-Aware Repeat Factor Sampling for Long-Tailed Object Detection Model Training in Unmanned Aerial Vehicles Surveillance Scenarios</a></h3>
+    <div class="meta au"><b>Taufiq Ahmed</b>, Abhishek Kumar, Constantino Álvarez Casado, Anlan Zhang, Tuomo Hänninen, Lauri Lovén, Miguel Bordallo López, Sasu Tarkoma</div>
+    <div class="meta"><span class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</span>, 2025</div>
+    <div class="acts"><a href="https://doi.org/10.1109/IROS60139.2025.11246733">Paper</a><a href="https://arxiv.org/abs/2503.21893">arXiv</a><a href="https://github.com/futurians/E-IRFS">Code</a></div>
+  </div>
+  <p class="meta">See <a href="https://scholar.google.com/citations?user=bTTmnvIAAAAJ&amp;hl=en">Google Scholar</a> for the full list.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <dl class="edu">
+    <dt>2026 to present</dt><dd>PhD in Computer Science, Center for Machine Vision and Signal Analysis, University of Oulu, Finland</dd>
+    <dt>Completed</dt><dd>MSc in Computer Science and Engineering, University of Oulu, Finland</dd>
+    <dt>Completed</dt><dd>BSc in Computer Science and Engineering, Daffodil International University, Bangladesh</dd>
+  </dl>
+</section>
+
+</main>
+<footer>© <span id="y">2026</span> Taufiq Ahmed · taufiq.ahmed@oulu.fi</footer>
+<script>{document.getElementById('y').textContent = new Date().getFullYear();}</script>
+</body>
+</html>
